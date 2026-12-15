@@ -13,7 +13,8 @@
     "./css/*": "./css/*.css",
     "./tokens.css": "./tokens.css",
     "./reset.css": "./reset.css",
-    "./a11y.css": "./a11y.css"
+    "./a11y.css": "./a11y.css",
+    "./design/diagram.json": "./design/diagram.json"
   },
   "files": [
     "cup.js",
@@ -24,14 +25,16 @@
     "themes/",
     "tokens.css",
     "reset.css",
-    "a11y.css"
+    "a11y.css",
+    "design/diagram.json"
   ],
   "scripts": {
     "test": "bash scripts/test.sh",
     "serve:test": "python3 -m http.server 8765 --bind 127.0.0.1",
     "test:open": "npx cypress open",
     "test:component": "npx cypress run --spec 'cypress/component/**/*.cy.js'",
-    "test:e2e": "npx cypress run --spec 'cypress/e2e/**/*.cy.js'"
+    "test:e2e": "npx cypress run --spec 'cypress/e2e/**/*.cy.js'",
+    "test:tokens": "node --test design/diagram.test.js"
   },
   "keywords": [
     "web-components",

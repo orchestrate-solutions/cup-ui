@@ -137,3 +137,14 @@ The levels and the rules for a new part are in [RULES.md](RULES.md). Some compon
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
+
+## Machine-readable diagram tokens
+
+`cup-ui/design/diagram.json` is the versioned design-token contract for
+graphical composition, usable without DOM or CSS. Sizes are scene units;
+spacing and font values resolve the default CSS aliases at a 16px reference
+root, and semantic roles use the default CUP-UI palette. An application may
+resolve the CSS aliases against its active theme; persisted drawings should
+retain the resolved values and token identifiers. This is a token contract,
+not a drawing or page-layout engine. Run `npm run test:tokens` to catch drift
+between the default CSS palette/scales and the portable values.
