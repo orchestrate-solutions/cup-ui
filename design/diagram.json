@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "unit": "scene",
+  "defaults": {"size": "medium", "role": "neutral", "stroke": "normal", "font": "lg", "gap": "lg"},
+  "sizes": {
+    "tiny": {"width": 80, "height": 48},
+    "small": {"width": 120, "height": 64},
+    "medium": {"width": 180, "height": 96},
+    "large": {"width": 260, "height": 144},
+    "huge": {"width": 360, "height": 200}
+  },
+  "strokes": {"thin": 1, "normal": 2, "bold": 4},
+  "spacing": {
+    "2xs": {"token": "--cup-space-2xs", "value": 2},
+    "xs": {"token": "--cup-space-xs", "value": 4},
+    "sm": {"token": "--cup-space-sm", "value": 8},
+    "md": {"token": "--cup-space-md", "value": 16},
+    "lg": {"token": "--cup-space-lg", "value": 24},
+    "xl": {"token": "--cup-space-xl", "value": 32},
+    "2xl": {"token": "--cup-space-2xl", "value": 48}
+  },
+  "fonts": {
+    "xs": {"token": "--cup-font-size-xs", "value": 12},
+    "sm": {"token": "--cup-font-size-sm", "value": 14},
+    "base": {"token": "--cup-font-size-base", "value": 16},
+    "lg": {"token": "--cup-font-size-lg", "value": 20},
+    "xl": {"token": "--cup-font-size-xl", "value": 24},
+    "2xl": {"token": "--cup-font-size-2xl", "value": 32}
+  },
+  "roles": {
+    "neutral": {"token": "--cup-color-on-surface", "color": "#e0e0e0"},
+    "process": {"token": "--cup-color-primary", "color": "#4fc3f7"},
+    "decision": {"token": "--cup-color-secondary", "color": "#b0bec5"},
+    "success": {"token": "--cup-color-success", "color": "#66bb6a"},
+    "warning": {"token": "--cup-color-warning", "color": "#ffa726"},
+    "error": {"token": "--cup-color-error", "color": "#ef5350"},
+    "info": {"token": "--cup-color-info", "color": "#29b6f6"}
+  }
+}
